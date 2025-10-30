@@ -1,0 +1,38 @@
+{
+	"nodes":[
+		{"id":"e5b6be1c1d221ecd","type":"file","file":"Historia/El pasado de Owen.md","x":-700,"y":-470,"width":400,"height":400,"color":"#ff0000"},
+		{"id":"64e11c4f2fc7952f","type":"file","file":"Historia/El inicio.md","x":-160,"y":-470,"width":400,"height":400},
+		{"id":"b217a21a9955695e","type":"file","file":"Historia/Conociendo a Rebecca.md","x":240,"y":-1270,"width":400,"height":400,"color":"2"},
+		{"id":"1af9cb77e6c80a59","type":"file","file":"Historia/Primer día de clases.md","x":640,"y":-470,"width":400,"height":400},
+		{"id":"61842487f86aed7c","type":"file","file":"Historia/Conociendo a Melisa.md","x":1040,"y":-1270,"width":400,"height":400,"color":"5"},
+		{"id":"93d8c303b92ea296","type":"file","file":"Historia/Chequeos semanales.md","x":1440,"y":-470,"width":400,"height":400},
+		{"id":"655e613459e1a8bb","type":"file","file":"Historia/Conociendo a Heather.md","x":1840,"y":-1270,"width":400,"height":400,"color":"3"},
+		{"id":"f676e294daa8abb5","type":"file","file":"Historia/Final Aislado.md","x":2240,"y":-470,"width":400,"height":400,"color":"1"},
+		{"id":"01378a1a3af3fc48","type":"file","file":"Historia/La chica misteriosa.md","x":2640,"y":-2280,"width":400,"height":400,"color":"#0e0075"},
+		{"id":"99f0f4a448a25b0c","type":"file","file":"Historia/Conociendo a Stefanie.md","x":2640,"y":-1270,"width":400,"height":400,"color":"#dd61ff"},
+		{"id":"cbfb12c3014909ac","type":"file","file":"Historia/Final Soltero.md","x":3320,"y":-1000,"width":400,"height":400,"color":"1"},
+		{"id":"01c5b9fc13c8ecb2","type":"file","file":"Historia/Final Encarcelado.md","x":3320,"y":-2480,"width":400,"height":400,"color":"#ff0000"},
+		{"id":"35141354c388bc8c","type":"file","file":"Historia/Final Bueno.md","x":3320,"y":-1470,"width":400,"height":400,"color":"#ff8585"},
+		{"id":"a611a3398b2e5763","type":"file","file":"Historia/Final Psicotico.md","x":3320,"y":-2040,"width":400,"height":400,"color":"#ff0000"}
+	],
+	"edges":[
+		{"id":"ec249dd0143e4bad","fromNode":"e5b6be1c1d221ecd","fromSide":"right","toNode":"64e11c4f2fc7952f","toSide":"left","color":"1"},
+		{"id":"c990e4b242f1b9de","fromNode":"64e11c4f2fc7952f","fromSide":"top","toNode":"b217a21a9955695e","toSide":"left","color":"2","label":"Acepta ir a la fiesta"},
+		{"id":"ac713c45e0210450","fromNode":"64e11c4f2fc7952f","fromSide":"right","toNode":"1af9cb77e6c80a59","toSide":"left","label":"Decide mantener\ndistancias\n\n"},
+		{"id":"21982b5aa5fa51ee","fromNode":"b217a21a9955695e","fromSide":"right","toNode":"61842487f86aed7c","toSide":"left","color":"5","label":"Rebecca no quiere\ntener nada que ver\ncon Owen /\nRebecca Muere"},
+		{"id":"02625d72ea87b1a1","fromNode":"1af9cb77e6c80a59","fromSide":"top","toNode":"61842487f86aed7c","toSide":"left","color":"5","label":"Decide acercarse a\nla chica que lo evita"},
+		{"id":"548a9d3e1e2de4b7","fromNode":"1af9cb77e6c80a59","fromSide":"right","toNode":"93d8c303b92ea296","toSide":"left","label":"Decide mantener\ndistancias"},
+		{"id":"9615206e6016ff77","fromNode":"93d8c303b92ea296","fromSide":"top","toNode":"655e613459e1a8bb","toSide":"left","color":"3","label":"Acepta ayudarla como asistente"},
+		{"id":"15d702cd1f1b4246","fromNode":"61842487f86aed7c","fromSide":"right","toNode":"655e613459e1a8bb","toSide":"left","color":"3","label":"Ella no lo\naprueba / Melisa\nMuere"},
+		{"id":"1fab352ef46aabb2","fromNode":"93d8c303b92ea296","fromSide":"right","toNode":"f676e294daa8abb5","toSide":"left","color":"1","label":"Rechaza la\noportunidad"},
+		{"id":"84a3cf1170b780cd","fromNode":"61842487f86aed7c","fromSide":"top","toNode":"01378a1a3af3fc48","toSide":"left","color":"#0e0075","label":"\n"},
+		{"id":"e2d9716c5561e0e6","fromNode":"655e613459e1a8bb","fromSide":"top","toNode":"01378a1a3af3fc48","toSide":"left","color":"#0e0075"},
+		{"id":"133ba633da5d0a00","fromNode":"b217a21a9955695e","fromSide":"top","toNode":"01378a1a3af3fc48","toSide":"left","color":"#0e0075"},
+		{"id":"773090728a795882","fromNode":"655e613459e1a8bb","fromSide":"right","toNode":"99f0f4a448a25b0c","toSide":"left","color":"#dd61ff","label":"Owen le rompe\nel corazón /\nHeather muere"},
+		{"id":"c1efbd0661adbf19","fromNode":"99f0f4a448a25b0c","fromSide":"top","toNode":"01378a1a3af3fc48","toSide":"bottom","color":"#0e0075"},
+		{"id":"6320b8928c2593cb","fromNode":"99f0f4a448a25b0c","fromSide":"right","toNode":"cbfb12c3014909ac","toSide":"left","color":"1","label":"Owen no\nmejora como\npersona"},
+		{"id":"1e71cfe66a6a7b9b","fromNode":"99f0f4a448a25b0c","fromSide":"right","toNode":"35141354c388bc8c","toSide":"left","color":"1","label":"Owen decide\nsuperar a Lea"},
+		{"id":"b6b734ba1351eb32","fromNode":"01378a1a3af3fc48","fromSide":"right","toNode":"01c5b9fc13c8ecb2","toSide":"left","color":"#ff0000","label":"Owen acepta\nla culpa"},
+		{"id":"0f98b6e4620b7eb8","fromNode":"01378a1a3af3fc48","fromSide":"right","toNode":"a611a3398b2e5763","toSide":"left","color":"#ff0000","label":"Owen Mata a\nSabrina"}
+	]
+}
